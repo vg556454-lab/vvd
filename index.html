@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>site oficial</title>
+</head>
+<style>
+    body{
+        background-color:rgb(14, 14, 14);
+        font-family:arial sans-serif;
+        margin:0;
+    }
+
+    h1{
+        color:white;
+        font-size:33px;
+        text-align:center;
+    }
+
+    @media(max-width:600px){
+        h1{
+            font-size:40px;
+            margin:45px auto 10px;
+        }
+    }
+
+    h2{
+        color:white;
+        font-size:20px;
+        text-align:center;
+    }
+
+    @media(max-width:600px){
+        h2{
+            font-size:18px;
+        }
+    }
+
+    .container-h2{
+        justify-content:flex-start;
+    }
+
+    h3{
+        color:rgb(101, 121, 233);
+        font-size:30px;
+        text-align:center;
+        margin:60px auto 10px;
+    }
+
+    @media(max-width:600px){
+        h3{
+            font-size:33px;
+            margin:60px auto 35px;
+        }
+    }
+
+    h4{
+        font-size:23px;
+        color:rgb(101, 121, 233);
+    }
+
+    p{
+        color:white;
+        font-size:19px;
+        text-align:center;
+        margin:10px 150px 10px;
+    }
+
+    @media(max-width:600px){
+        p{
+            font-size:20px;
+            margin:-15px 30px 10px;
+        }
+    }
+
+      img{
+        width:160px;
+        height:110px;
+        border-radius:10px;
+    }
+    
+    .container-img1{
+        display:flex;
+        justify-content:center;
+    }
+
+    .container-img1 img{
+        width:380px;
+        height:250px;
+        border-radius:10px;
+        object-fit:cover;
+    }
+
+    .container-img2{
+        margin:5px auto 10px;
+        display:flex;
+        justify-content:center;
+        gap:5px;
+    }
+
+    .container-img3{
+        margin:5px auto 10px;
+        display:flex;
+        justify-content:center;
+        gap:5px;
+    }
+
+    .container-img4{
+        margin:5px auto 40px;
+        display:flex;
+        justify-content:center;
+        gap:5px;
+    }
+
+    .serviços p{
+        text-align:center;
+        margin:0px 10px 10px 10px;
+    }
+
+    @media(max-width:600px){
+    .serviços p{
+        text-align:left;
+        margin:0px 10px 10px 10px;
+        }
+    }
+
+    .serviços h4{
+        text-align:center;
+        margin:17px 10px 10px 10px;
+    }
+
+    @media(max-width:600px){
+    .serviços h4{
+        text-align:left;
+        margin:17px 10px 10px 10px;
+        }
+    }
+
+    .horarios p{
+        text-align:center;
+        font-size:18px;
+        margin:10px;
+    }
+
+    @media(max-width:600px){
+        .horarios p{
+            text-align:left;
+        }
+    }
+
+    button{
+        width:260px;
+        height:60px;
+        background-color:rgb(0, 175, 0);
+        color:white;
+        border-radius:15px;
+        font-size:20px;
+        cursor:pointer;
+        border:none;
+        transition:0.5s;
+    }
+
+    button:hover{
+        transform:scaleX(1.03);
+    }
+
+    @media(max-width:600px){
+        button{
+            width:270px;
+            height:75px;
+        }
+    }
+
+    .button{
+        text-align:center;
+        margin:10px 10px 100px 10px
+    }
+
+    .card{
+        background-color:rgb(0, 0, 0);
+        width:100%;
+        color:white;
+        height:60px;
+        font-size:22px;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .container-texto{
+        background-color:rgb(37, 37, 37);
+        margin:auto 70px;
+        border-radius:15px;
+    }
+
+    @media(max-width:600px){
+        .container-texto{
+            margin:auto;
+
+        background-color:rgb(66, 66, 66);
+        }
+    }
+
+    .container-texto p{
+        padding:20px;
+    }
+
+    .menu{
+        background-color:rgb(15, 45, 150);
+        display:flex;
+        justify-content:flex-start;
+        align-items:center;
+        padding:15px 25px;
+        position:fixed;
+        top:0;
+        width:100%;
+    }
+
+    .menu nav{
+        margin-left:80px;
+    }
+
+    @media(mxa-width:600px){
+        .menu nav{
+            margin-left:70px;
+        }
+    }
+
+    .menu h1{
+        color:white;
+        margin:0;
+    }
+
+    .menu nav a{
+        color:white;
+        text-decoration:none;
+        margin-left:20px;
+        font-size:20px;
+    }
+
+    .menu nav a:hover{
+        color:rgb(180, 200, 255);
+    }
+
+    html{
+        scroll-behavior:smooth;
+    }
+
+    .inicio{
+        padding:80px;
+    }
+</style>
+<body>
+    <header class="menu">
+        <h1>Empresa</h1>
+        <nav>
+            <a href="#Sobre">Sobre</a>
+            <a href="#Serviços">Serviços</a>
+            <a href="#Galeria">Galeria</a>
+            <a href="#Contato">Contato</a>
+        </nav>
+    </header>
+   <section class="inicio">
+    <h1>Sua Empresa na internet</h1>
+    <h2>Atendimento profissional, qualidade e confiança.</h2>
+    <div class="container-img1">
+    <img src="frente2.jpg">
+      </div>
+      </section>
+      <div class="container-texto">
+      <h3 id="Sobre">Sobre nós</h3>
+      <p>Nascemos com o propósito de transformar o mercado através de soluções inovadoras, 
+      eficientes e de alta qualidade. Desde o início de nossa trajetória, buscamos entender 
+      as reais necessidades de nossos clientes para entregar resultados que façam a diferença 
+      no dia a dia. Acreditamos que o sucesso é construído através de parcerias sólidas, 
+      transparência e um atendimento humanizado. Por isso, contamos com uma equipe dedicada e 
+      comprometida em superar expectativas, combinando experiência técnica com um olhar atento às 
+      novidades do setor. Mais do que prestar um serviço ou entregar um produto, nosso objetivo é 
+      construir parcerias duradouras. Atuamos com dedicação diária, seriedade e foco total na 
+      satisfação de quem escolhe caminhar ao nosso lado. Cuidar da aparência vai muito além de 
+      um simples corte de cabelo ou de aparar a barba. É sobre expressar sua identidade, renovar a 
+      autoconfiança e reservar um tempo para você. Nosso compromisso é entregar excelência em cada 
+      detalhe, unindo as técnicas mais modernas do mercado ao respeito pela barbearia tradicional.
+      </p>
+      </div>
+        <h3 id="Serviços">Nossos serviços</h3>
+        <div class="serviços">
+        <h4>Serviço 1</h4>
+        <p>Descrição do serviço oferecido.</p>
+
+        <h4>Serviço 2</h4>
+        <p>Descrição do seviço oferecido.</p>
+
+        <h4>Serviço 3</h4>
+        <p>Descrição do serviço oferecido.</p>
+        </div>
+
+            <h3 id="Galeria">Galeria</h3>
+        <div class="container-img2">
+        <img src="galeria8.jpg">
+        <img src="galeria1.jpg">
+        <img src="galeria3.jpg">
+        </div>
+
+        <div class="container-img3">
+        <img src="galeria4.jpg">
+        <img src="galeria5.jpg">
+        <img src="galeria6.jpg">
+      </div>
+
+      <div class="container-img4">
+        <img src="galeria8.jpg">
+        <img src="galeria3.jpg">
+        <img src="galeria1.jpg">
+      </div>
+
+      <h3>Horários de funcionamento</h3>
+      <div class="horarios">
+      <p>Segunda a sexta - 8h ás 20h</p>
+      <p>Sábado - 8h ás 18h</p>
+      <p>Domingo - Fechado</p>
+      </div>
+
+      <h3>Localização📍</h3>
+      <div class="horarios">
+      <p>Rua Exemplo, 123</p>
+      <p>Centro - Teresina/Pi</p>
+      <p>Bairro - Todos os Santos</p>
+      <p>Casa 21</p>
+      </div>
+
+      <h3 id="Contato">Contato 📞</h3>
+      <div class="button">
+      <a href="https://wa.me/5586995070074?text=Olá!%Gosataria%20de%20Agendar%20um%20Horário."
+      target="-blank">
+    <button>Falar no WhatsApp</button>
+    </a>
+    </div>
+    <div class="card">
+        @ 2026 Desenvolvido por Vitorlabs
+    </div>
+</body>
+</html>
